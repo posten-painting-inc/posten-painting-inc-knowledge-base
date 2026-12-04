@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://posten-painting-inc.github.io/posten-painting-inc-knowledge-base/sitemap.xml
