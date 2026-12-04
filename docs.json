@@ -11,8 +11,29 @@
   "navigation": {
     "groups": [
       {
+        "group": "Interior Painting",
+        "pages": [
+          "sherwin-williams-duration-interior-paint",
+          "wallpaper-removal"
+        ]
+      },
+      {
+        "group": "Staining & Finishes",
+        "pages": [
+          "eggshell-finish"
+        ]
+      },
+      {
+        "group": "Color & Preparation",
+        "pages": [
+          "primer-application"
+        ]
+      },
+      {
         "group": "More Topics",
         "pages": [
+          "voc-free-paint",
+          "paintbrush",
           "posten-painting-inc-reviews"
         ]
       },
