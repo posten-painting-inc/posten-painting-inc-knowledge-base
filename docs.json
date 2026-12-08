@@ -11,6 +11,12 @@
   "navigation": {
     "groups": [
       {
+        "group": "Core Services",
+        "pages": [
+          "painters-tape"
+        ]
+      },
+      {
         "group": "Interior Painting",
         "pages": [
           "sherwin-williams-duration-interior-paint",
@@ -20,7 +26,8 @@
       {
         "group": "Staining & Finishes",
         "pages": [
-          "eggshell-finish"
+          "eggshell-finish",
+          "stain-removal"
         ]
       },
       {
@@ -30,9 +37,24 @@
         ]
       },
       {
+        "group": "Lead Paint & Safety",
+        "pages": [
+          "epa-certified-lead-based-paint-renovation-contractor"
+        ]
+      },
+      {
+        "group": "Standards & Licensing",
+        "pages": [
+          "oregon-ccb-license-162595"
+        ]
+      },
+      {
         "group": "More Topics",
         "pages": [
           "voc-free-paint",
+          "spackle",
+          "touch-up-services",
+          "painting-safety-standards",
           "paintbrush",
           "posten-painting-inc-reviews"
         ]
