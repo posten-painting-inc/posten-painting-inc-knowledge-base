@@ -19,7 +19,9 @@
       {
         "group": "Interior Painting",
         "pages": [
+          "wall-texturing",
           "sherwin-williams-duration-interior-paint",
+          "wall-preparation",
           "wallpaper-removal"
         ]
       },
@@ -61,6 +63,8 @@
           "surface-protection",
           "furniture-protection",
           "brushes-and-rollers",
+          "paint-application-tools",
+          "cleanup-process",
           "paintbrush",
           "posten-painting-inc-reviews"
         ]
