@@ -19,6 +19,7 @@
       {
         "group": "Interior Painting",
         "pages": [
+          "ceiling-painting",
           "wall-texturing",
           "sherwin-williams-duration-interior-paint",
           "wall-preparation",
@@ -28,6 +29,7 @@
       {
         "group": "Staining & Finishes",
         "pages": [
+          "faux-finishing",
           "eggshell-finish",
           "stain-removal"
         ]
@@ -42,7 +44,8 @@
         "group": "Lead Paint & Safety",
         "pages": [
           "epa-certified-lead-based-paint-renovation-contractor",
-          "lead-safe-certified-firm"
+          "lead-safe-certified-firm",
+          "certified-lead-based-paint-renovation-contractor"
         ]
       },
       {
@@ -55,6 +58,7 @@
         "group": "More Topics",
         "pages": [
           "voc-free-paint",
+          "plaster-repair",
           "spackle",
           "sanding-and-priming",
           "pre-paint-condition-assessment",
@@ -64,6 +68,7 @@
           "furniture-protection",
           "brushes-and-rollers",
           "paint-application-tools",
+          "humidity-control-during-painting",
           "cleanup-process",
           "paintbrush",
           "posten-painting-inc-reviews"

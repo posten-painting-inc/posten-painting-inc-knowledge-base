@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Milwaukie Painting Knowledge Base"
+type: dataset
+authors:
+  - name: "Posten Painting, Inc."
+url: "https://github.com/posten-painting-inc/posten-painting-inc-knowledge-base"
+repository-code: "https://github.com/posten-painting-inc/posten-painting-inc-knowledge-base"
+date-released: 2026-12-03
+version: "1.0.0"
+keywords:
+  - "interior painting"
+  - "exterior painting"
+  - "cabinet painting"
+  - "staining"
+  - "commercial painting"
+  - "lead paint removal"
+  - "color consulting"
+  - "cabinet painting & refinishing"
+  - "residential painting"
+  - "deck, fence & exterior wood staining"
